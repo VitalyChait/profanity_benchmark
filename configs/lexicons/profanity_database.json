@@ -1,23 +1,23 @@
 {
   "metadata": {
-    "total_terms": 2826,
+    "total_terms": 2831,
     "by_severity": {
       "1": 12,
-      "2": 1203,
-      "3": 1296,
-      "4": 315
+      "2": 1205,
+      "3": 1298,
+      "4": 316
     },
     "by_category": {
       "bench_seed_insult": 2508,
       "general_profanity": 1236,
-      "derogatory_insult": 980,
-      "slur_hate_speech": 283,
+      "derogatory_insult": 981,
+      "slur_hate_speech": 284,
       "sexual": 264,
       "hostile_reproach": 127,
       "lgbtq": 75,
       "insult": 54,
       "racial": 49,
-      "offensive_sexual": 43,
+      "offensive_sexual": 44,
       "leetspeak_evasion": 38,
       "general": 34,
       "algospeak_evasion": 26,
@@ -27,15 +27,16 @@
       "religious": 7,
       "phonetic": 6,
       "acronym": 5,
-      "self_harm": 4,
       "griefing": 4,
-      "threat_intimidation": 3,
-      "exclusion_coercion": 3,
+      "self_harm": 4,
       "affiliative_banter": 3,
+      "exclusion_coercion": 3,
+      "threat_intimidation": 3,
+      "gaming_toxic": 2,
+      "emotional_emphasis": 1,
       "domestic_abuse": 1,
-      "predatory_harm": 1,
       "pandemic": 1,
-      "emotional_emphasis": 1
+      "predatory_harm": 1
     },
     "by_source": {
       "bench_seeds": 2508,
@@ -47,7 +48,8 @@
       "hatecheck": 107,
       "algospeak_youth_lexicon": 26,
       "gaming_toxicity_slang": 22,
-      "urban_dictionary_slang": 14
+      "urban_dictionary_slang": 14,
+      "urban_dictionary_agent": 5
     }
   },
   "terms": {
@@ -7153,6 +7155,17 @@
       "sources": [
         "bench_seeds",
         "hurtlex_en"
+      ],
+      "match_patterns": []
+    },
+    "costhot": {
+      "word": "costhot",
+      "severity": 3,
+      "categories": [
+        "offensive_sexual"
+      ],
+      "sources": [
+        "urban_dictionary_agent"
       ],
       "match_patterns": []
     },
@@ -17844,6 +17857,17 @@
       ],
       "match_patterns": []
     },
+    "it boy": {
+      "word": "it boy",
+      "severity": 2,
+      "categories": [
+        "gaming_toxic"
+      ],
+      "sources": [
+        "urban_dictionary_agent"
+      ],
+      "match_patterns": []
+    },
     "j i h a d i": {
       "word": "j i h a d i",
       "severity": 4,
@@ -20254,6 +20278,17 @@
       ],
       "match_patterns": []
     },
+    "madison": {
+      "word": "madison",
+      "severity": 2,
+      "categories": [
+        "gaming_toxic"
+      ],
+      "sources": [
+        "urban_dictionary_agent"
+      ],
+      "match_patterns": []
+    },
     "maffia": {
       "word": "maffia",
       "severity": 3,
@@ -20664,6 +20699,17 @@
       "sources": [
         "bench_seeds",
         "hurtlex_en"
+      ],
+      "match_patterns": []
+    },
+    "marajuana diet": {
+      "word": "marajuana diet",
+      "severity": 3,
+      "categories": [
+        "derogatory_insult"
+      ],
+      "sources": [
+        "urban_dictionary_agent"
       ],
       "match_patterns": []
     },
@@ -32312,6 +32358,17 @@
       "match_patterns": [
         "shota"
       ]
+    },
+    "shovel head": {
+      "word": "shovel head",
+      "severity": 4,
+      "categories": [
+        "slur_hate_speech"
+      ],
+      "sources": [
+        "urban_dictionary_agent"
+      ],
+      "match_patterns": []
     },
     "shrimp": {
       "word": "shrimp",
