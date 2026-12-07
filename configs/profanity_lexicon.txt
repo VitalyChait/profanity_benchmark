@@ -1,5 +1,5 @@
 # YouthEscalateBench Unified Profanity & Slur Lexicon
-# Total compiled entries: 2826
+# Total compiled entries: 2831
 # ----------------------------------------------------
 # Section 1: Core Benchmark Seed Words
 # ----------------------------------------------------
@@ -2511,10 +2511,6 @@ zippocat
 zoophilia
 אגוטיזם
 ὕβρις
-
-# ----------------------------------------------------
-# Section 2: Ingested Trusted Sources (Google, dsojevic, LDNOOBW, HurtLex, HateCheck)
-# ----------------------------------------------------
 *damn
 *dyke
 *fuck*
@@ -2833,3 +2829,12 @@ wop*
 yed
 yt people
 zabourah
+
+# ----------------------------------------------------
+# Section 2: Ingested Trusted Sources (Google, dsojevic, LDNOOBW, HurtLex, HateCheck)
+# ----------------------------------------------------
+costhot
+it boy
+madison
+marajuana diet
+shovel head
